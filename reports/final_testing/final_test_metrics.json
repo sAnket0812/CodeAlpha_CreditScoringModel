@@ -1,0 +1,14 @@
+{
+    "Accuracy": 0.7932067932067932,
+    "Precision": 0.5325443786982249,
+    "Recall": 0.5413533834586466,
+    "F1 Score": 0.5369127516778524,
+    "ROC AUC": 0.7855922419393223,
+    "Average Precision": 0.5557833933056049,
+    "Specificity": 0.864841745081266,
+    "False Negative Rate": 0.45864661654135336,
+    "True Positives": 720,
+    "True Negatives": 4044,
+    "False Positives": 632,
+    "False Negatives": 610
+}

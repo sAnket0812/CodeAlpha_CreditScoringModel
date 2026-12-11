@@ -1,0 +1,50 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+reports/coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+data/*.xls
+data/*.xlsx
+data/*.csv
+data/splits/
+
+# Generated model binaries
+models/*.joblib
+
+# Individual prediction records
+reports/final_testing/test_predictions.csv
+reports/explainability/high_score_explanation.csv
+reports/explainability/low_score_explanation.csv
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log

@@ -1,0 +1,12 @@
+{
+    "model_name": "Advanced XGBoost",
+    "explanation_method": "Tree SHAP",
+    "dataset": "validation",
+    "sample_size": 1000,
+    "input_features": 27,
+    "most_influential_feature": "PAY_0",
+    "maximum_explanation_error": 2.86102294921875e-06,
+    "explanation_unit": "log_odds",
+    "high_example_score": 0.9563493728637695,
+    "low_example_score": 0.04063529893755913
+}
